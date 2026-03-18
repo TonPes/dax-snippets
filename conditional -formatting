@@ -1,0 +1,10 @@
+</> Markdown
+
+## Month over Month Sales Growth
+
+CF MoM = 
+SWITCH (
+    TRUE(),
+    [% MoM Growth] < 0, "#FF2A00",
+    [% MoM Growth] >= 0, "#00FF33"
+    )
